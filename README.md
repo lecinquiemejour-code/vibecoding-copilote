@@ -30,6 +30,7 @@ le bilan.
 ## Installation
 
 ### Dans l'app Claude (claude.ai) et Claude Desktop
+
 1. Téléchargez le fichier ZIP du dépôt (voir **Télécharger le skill** ci-dessus).
 2. Dans Claude, allez dans **Customize** (Personnaliser) → **Skills** (Compétences) → **« + »** → **« + Create skill »** (Créer une compétence) → **« Upload a skill »** (Importer une compétence).
 3. Téléversez le fichier `.zip` téléchargé.
@@ -75,7 +76,8 @@ et reprends le chantier là où il s'est arrêté.
 VibeCoding est une méthode de développement assisté par IA fondée sur la boucle
 **PDCA** (Plan-Do-Check-Act) et la **validation humaine** à chaque étape :
 
-- **Cadrage** — à partir du PRD, on co-construit en dialogue l'architecture & la stack, le découpage en features (FDD) et le plan d'action. Chaque document est validé un par un.
+- **PRD — le point de départ.** Le copilote part de votre PRD (le *quoi* de l'app, avant tout code). Vous n'en avez pas ? Il vous interviewe pour le co-construire — mini-cours puis 7 briques, ~15 min — et enchaîne ensuite. Il ne l'invente jamais seul, et rien ne se code tant qu'il n'est pas validé.
+- **Cadrage** — à partir du PRD validé, on co-construit en dialogue l'architecture & la stack, le découpage en features (FDD) et le plan d'action. Chaque document est validé un par un.
 - **Construction** — on bâtit l'app **une feature à la fois**, avec **trois portes** : **GO #1** (autoriser l'écriture du code), **GO #2** (autoriser le commit local), **GO MISE EN LIGNE** (l'unique publication, en fin de projet).
 - **Le test, c'est l'humain** — à chaque feature, l'agent lance le **serveur local** et c'est *vous* qui validez dans votre navigateur ; l'agent ne s'auto-valide jamais.
 - **Clôture** — mise en ligne (Netlify), `walkthrough`, `post-mortem`, puis pistes pour aller plus loin.
