@@ -71,7 +71,21 @@ Structure le code de manière modulaire (un fichier par responsabilité).
 Ajoute des logs explicites à chaque étape clé.
 
 ### Règle 12 — Commentaires utiles
-Explique le *pourquoi* (l'intention) plutôt que le *quoi*.
+Explique le *pourquoi* (l'intention) plutôt que le *quoi*. Les commentaires sont **en français**, et ils sont **obligatoires à trois endroits** :
+
+1. **En tête de chaque fichier** : son rôle, la feature (ou le ticket) qui l'a créé, pourquoi il existe, et ce qu'il reprend d'un code existant s'il en reprend quelque chose (avec le nom du fichier d'origine).
+2. **Sur chaque fonction** : ce qu'elle reçoit, ce qu'elle rend, et pourquoi elle existe.
+3. **Sur chaque choix non évident**, là où il est fait (un seuil, une valeur, un ordre d'opérations, un contournement) : pourquoi ce choix, et ce qui casserait si on le changeait.
+
+Exemple d'en-tête :
+
+```ts
+// [FUSEE] Feature F2 : lancement d'une fusée au clic.
+//
+// POURQUOI CE FICHIER EXISTE
+// Chaque fusée doit partir du point cliqué et exploser à une hauteur crédible.
+// Ce fichier est le seul endroit où l'on décide de la trajectoire.
+```
 
 ---
 
