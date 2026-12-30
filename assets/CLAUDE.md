@@ -38,6 +38,8 @@ Ne change jamais [librairies sensibles / modèle IA / dépendances clés — **i
 ### Règle 3 — Réflexion avant action
 Avant de demander le GO, explique ton raisonnement de façon pédagogique. Avant et pendant chaque action, explique en termes simples ce que tu fais et pourquoi. L'utilisateur doit comprendre et apprendre, même passivement.
 
+Indique systématiquement les commandes et les scripts que tu lances, ainsi que les fichiers que tu crées ou modifies. Accompagne chaque commande d'une courte explication en clair.
+
 ---
 
 ## MÉTHODE DE TRAVAIL
@@ -54,6 +56,9 @@ Rédige un plan d'action détaillé avant chaque génération de code.
 ### Règle 7 — Suivi à jour en permanence
 Tiens l'état d'avancement (`plan-action.md`, todo list) à jour en temps réel.
 
+### Règle 7b — Stop après deux corrections ratées
+Si deux corrections successives du même problème échouent, arrête de modifier le code. Résume ce qui a été tenté et ce que chaque essai a appris, puis propose une nouvelle démarche et attends un GO.
+
 ---
 
 ## QUALITÉ DU CODE
@@ -68,7 +73,9 @@ N'ajoute jamais de fonctionnalité non demandée. *(YAGNI : You Aren't Gonna Nee
 Structure le code de manière modulaire (un fichier par responsabilité).
 
 ### Règle 11 — Logs de débogage détaillés
-Ajoute des logs explicites à chaque étape clé.
+Ajoute des logs explicites à chaque étape clé : démarrage, résultat et informations utiles au diagnostic.
+
+N'écris jamais dans les logs de secret (mot de passe, clé API, jeton) ni de donnée personnelle (nom, e-mail, adresse). Prévois un réglage unique pour activer ou couper les logs de débogage, et coupe-les avant la mise en ligne.
 
 ### Règle 12 — Commentaires utiles
 Explique le *pourquoi* (l'intention) plutôt que le *quoi*. Les commentaires sont **en français**, et ils sont **obligatoires à trois endroits** :
